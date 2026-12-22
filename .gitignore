@@ -1,0 +1,11 @@
+# macOS Finder metadata
+.DS_Store
+
+# Python environments and bytecode
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local MNIST downloads and new experiment logs
+/data/MNIST/
+/wandb/
